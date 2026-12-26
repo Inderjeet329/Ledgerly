@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Ledgerly</string>
+    <string name="auth_hero_desc">Personal finance illustration with charts, coins, and receipts</string>
+    <string name="auth_headline">Calm clarity for every dollar</string>
+    <string name="auth_subtitle">Track daily expenses, set smart budgets, and customize your own categories with icons and colors.</string>
+    <string name="action_sign_in_google">Sign in with Google</string>
+    <string name="auth_privacy_note">Secured with Google Sign-In and isolated to your private cloud ledger.</string>
+    <string name="nav_overview">Overview</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_budgets">Budgets</string>
+    <string name="nav_insights">Insights</string>
+    <string name="nav_categories">Categories</string>
+    <string name="action_add_entry">Add</string>
+    <string name="action_add_category">New Category</string>
+    <string name="cd_previous_month">Previous month</string>
+    <string name="cd_next_month">Next month</string>
+    <string name="cd_open_settings">Account and settings</string>
+    <string name="cd_edit_category">Edit category</string>
+    <string name="cd_delete_category">Delete category</string>
+    <string name="cd_delete_entry">Delete entry</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_close_sheet">Close</string>
+</resources>
